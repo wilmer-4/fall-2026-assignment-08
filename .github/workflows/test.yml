@@ -1,6 +1,6 @@
 name: Run Test
 
-'on': 
+on: 
   push:
     branches: ['**']
 
